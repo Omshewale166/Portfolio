@@ -6,13 +6,13 @@ import ContactForm from '../components/ContactForm'
 import Interactions from '../components/Interactions'
 import PerspectiveTunnelHero from '../components/ui/perspective-tunnel-hero'
 import { Hero } from '../components/ui/hero-1'
-import { LINKEDIN } from '../lib/config'
+import { INSTAGRAM, LINKEDIN } from '../lib/config'
 
 const ld = {
   '@context': 'https://schema.org', '@type': 'Person', name: 'Om Shewale', jobTitle: 'Full-Stack Developer',
   address: { '@type': 'PostalAddress', addressLocality: 'Mumbai', addressCountry: 'IN' },
   knowsAbout: ['JavaScript', 'TypeScript', 'Node.js', 'Python', 'MongoDB', 'SQL'],
-  sameAs: ['https://github.com/Omshewale166'],
+  sameAs: ['https://github.com/Omshewale166', LINKEDIN, INSTAGRAM],
 }
 
 function SocialLinks() {
@@ -20,6 +20,7 @@ function SocialLinks() {
     <div className="social-links">
       <a className="so" href="https://github.com/Omshewale166" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg><use href="#gh" /></svg></a>
       <a className="so" href={LINKEDIN} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg><use href="#li" /></svg></a>
+      <a className="so" href={INSTAGRAM} target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg></a>
       <a className="so" href="mailto:omshewale28@gmail.com" aria-label="Email"><svg><use href="#ml" /></svg></a>
     </div>
   )
@@ -79,7 +80,7 @@ export default function Page() {
 <section id="education" style={{'--s':'var(--b)'}}>
 <h2 className="rv"><em>Education</em></h2>
 <div className="grid rv" style={{gridTemplateColumns:'repeat(auto-fit,minmax(min(100%,280px),1fr))'}}>
-<div className="card"><span className="yr">2025</span><h3>MCA</h3><p className="meta">Thakur Institute of Management Studies Career Development & Research, University of Mumbai. Pursuing, 7.85 SGPI.</p></div>
+<div className="card"><span className="yr">2026</span><h3>MCA</h3><p className="meta">Thakur Institute of Management Studies Career Development & Research, University of Mumbai. Pursuing, 7.85 SGPI.</p></div>
 <div className="card"><span className="yr">2025</span><h3>Bachelor's degree</h3><p className="meta">Chikitsak Samuha's Sir Sitaram and Lady Shantabai Patkar College & V. P. Varde College of Commerce and Economics, University of Mumbai. 7.1 CGPA.</p></div>
 <div className="card"><span className="yr">2022</span><h3>HSC, Science</h3><p className="meta">Gokhale Education Society's Shri Bhausaheb Vartak Arts, Commerce & Science College. 62.33%.</p></div>
 <div className="card"><span className="yr">2020</span><h3>SSC</h3><p className="meta">Mother Teresa English Primary and Secondary School. 71%.</p></div>
@@ -97,10 +98,10 @@ export default function Page() {
 <section id="achievements" style={{'--s':'var(--e)'}}>
 <h2 className="rv"><em>Achievements</em></h2>
 <div className="grid rv">
-<div className="card"><div className="ck">✓</div><h3>Shipped a live app</h3><p className="meta">Speech Translation App handles live speech, translation and audio download.</p></div>
-<div className="card"><div className="ck">✓</div><h3>Building for road safety</h3><p className="meta">CrashNotify detects collisions and alerts emergency contacts.</p></div>
-<div className="card"><div className="ck">✓</div><h3>Helped run Vista</h3><p className="meta">Organizing committee member for an inter-collegiate technical festival.</p></div>
-<div className="card"><div className="ck">✓</div><h3>Managed an e-sports team</h3><p className="meta">Player and manager in competitive tournaments.</p></div>
+<div className="card"><div className="ck">âœ“</div><h3>Shipped a live app</h3><p className="meta">Speech Translation App handles live speech, translation and audio download.</p></div>
+<div className="card"><div className="ck">âœ“</div><h3>Building for road safety</h3><p className="meta">CrashNotify detects collisions and alerts emergency contacts.</p></div>
+<div className="card"><div className="ck">âœ“</div><h3>Helped run Vista</h3><p className="meta">Organizing committee member for an inter-collegiate technical festival.</p></div>
+<div className="card"><div className="ck">âœ“</div><h3>Managed an e-sports team</h3><p className="meta">Player and manager in competitive tournaments.</p></div>
 </div>
 </section>
 
@@ -120,8 +121,9 @@ export default function Page() {
 </div>
 </section>
 </main>
-      <footer>© 2026 Om Shewale. Designed and built in Mumbai.<br />Built with WebGL shaders, the View Transitions API and scroll-driven CSS animations.</footer>
+      <footer>Â© 2026 Om Shewale. Designed and built in Mumbai.<br />Built with WebGL shaders, the View Transitions API and scroll-driven CSS animations.</footer>
       <Interactions />
     </>
   )
 }
+
