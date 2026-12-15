@@ -45,6 +45,7 @@ export default function PerspectiveTunnelHero() {
               <p>{project.description}</p>
               <div className="tunnel-tags">{project.stack.slice(0, 4).map((tag) => <span className="chip" key={tag}>{tag}</span>)}</div>
               <div className="project-links">
+                {project.demo && <a className="btn" href={project.demo} target="_blank" rel="noopener noreferrer">Live demo <span aria-hidden="true">↗</span></a>}
                 <Link className="btn" href={`/projects/${project.slug}`}>Project details</Link>
                 <a className="btn gh" href={project.repository} target="_blank" rel="noopener noreferrer">Repository <span aria-hidden="true">â†—</span></a>
               </div>

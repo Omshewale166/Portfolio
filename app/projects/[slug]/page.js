@@ -31,6 +31,7 @@ export default async function ProjectPage({ params }) {
             <h1>{project.title}</h1>
             <p className="project-detail-summary">{project.description}</p>
             <div className="project-detail-actions">
+              {project.demo && <a className="btn" href={project.demo} target="_blank" rel="noopener noreferrer">Open live demo <span aria-hidden="true">↗</span></a>}
               <a className="btn" href={project.repository} target="_blank" rel="noopener noreferrer">Open GitHub repository <span aria-hidden="true">â†—</span></a>
               <Link className="btn gh" href="/#projects">All projects</Link>
             </div>
